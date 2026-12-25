@@ -1,0 +1,6 @@
+streamlit==1.52.2
+altair==6.0.0
+numpy==2.3.3
+pandas==2.3.3
+yfinance==1.4.0
+tzdata==2025.2
